@@ -12,10 +12,6 @@ const config = {
 		}),
 		prerender: {
 			handleHttpError: ({ path, referrer, message }) => {
-				// terms/privacy/contact ページは未作成のため無視
-				if (['/terms', '/privacy', '/contact'].includes(path)) {
-					return;
-				}
 				// 存在しない画像ファイルは警告のみ（一部記事で画像が欠損）
 				if (path.startsWith('/images/')) {
 					console.warn(`Warning: Missing image ${path} (linked from ${referrer})`);

@@ -1,7 +1,7 @@
 ---
 title: 執筆バックログ
 type: moc
-updated: 2026-06-13
+updated: 2026-11-01
 tags: [writing, travel]
 ---
 
@@ -40,8 +40,8 @@ tags: [writing, travel]
 
 | 優先 | 記事案 | ソース | カテゴリ | 粒度 |
 |------|--------|--------|----------|------|
-| 高 | 北千住エリア中古マンション 3 物件比較（売却損益試算） | [`assets/資金計画.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/assets/資金計画.md) | 金融 | M — 表そのまま活かせる |
-| 高 | マンション購入検討メモ（条件・業者・内見） | [`assets/不動産投資.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/assets/不動産投資.md) + [`diary/2026H1.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/diary/2026H1.md)（6/13 方針） | 金融 | L — 分割可（条件 / 業者選び / 読書メモ） |
+| 高 | 北千住エリア中古マンション 3 物件比較（売却損益試算） | [`funding-plan.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/assets/knowledge/real-estate/funding-plan.md) | 金融 | 公開不要（2026-11-01）。正本は手元の試算のまま |
+| 高 | マンション購入検討メモ（条件・業者・内見） | [`real-estate/README.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/assets/knowledge/real-estate/README.md) | 金融 | 公開不要（2026-11-01）。正本は手元のメモのまま |
 | 中 | クレカ・ポイント還元の整理（2026 版） | [`assets/お金.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/assets/お金.md) | FinTech | S — [point-buy-smartphone](../node/app/src/routes/blog/posts/point-buy-smartphone.md) の続編 |
 | 中 | 確定申告・所得控除メモ（医療費控除など） | [`assets/税金.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/assets/税金.md) + diary 確定申告言及 | 金融 | M |
 | 低 | 台北旅行（2025-04） | [`trip/2025-04-25_台北/メモ.md`](https://github.com/keitaroooo/keitaro-yamaguchi/blob/main/trip/2025-04-25_台北/メモ.md) | 旅 | S — **見出しのみ。旅行記録を trip/ に追記してから** |

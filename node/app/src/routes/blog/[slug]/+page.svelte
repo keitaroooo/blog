@@ -13,10 +13,10 @@
   }
 
   header p {
-    color: #AAA;
-    text-transform: uppercase;
-    font-family: Rubik, sans-serif;
-    font-weight: 600;
+    color: var(--color-neutral-solid-gray-700);
+    font-family: var(--font-family-sans);
+    font-weight: 400;
+    font-size: 16px;
   }
 
   header hr {
@@ -56,13 +56,16 @@
 
   aside {
     align-self: start;
+    color: var(--color-neutral-solid-gray-700);
+    font-family: var(--font-family-sans);
     font-size: 0.9rem;
     position: sticky;
     top: 1em;
   }
 
   aside p {
-    font-family: Rubik, sans-serif;
+    color: var(--color-neutral-solid-gray-900);
+    font-family: var(--font-family-sans);
     font-weight: 600;
     margin: 0 0 0.4em;
   }
@@ -82,6 +85,7 @@
   }
 
   aside a {
+    color: var(--color-primitive-blue-900);
     text-decoration: none;
   }
 
