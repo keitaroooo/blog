@@ -6,14 +6,13 @@
 <style>
   h2,
   .post-item-footer {
-    font-family: Rubik, sans-serif;
+    font-family: var(--font-family-sans);
     font-weight: 700;
   }
 
   .post-item-date {
-    color: #AAA;
+    color: var(--color-neutral-solid-gray-700);
     text-align: left;
-    text-transform: uppercase;
     margin-right: 16px;
   }
 

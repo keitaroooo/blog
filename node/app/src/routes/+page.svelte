@@ -13,8 +13,14 @@
   }
 
   h1 {
+    display: inline;
     font-weight: 700;
+    font-size: 32px;
+    line-height: 1.5;
     margin-bottom: 0.5em;
+    padding: 0 0.1em;
+    color: var(--color-neutral-solid-gray-900);
+    background: linear-gradient(transparent 62%, var(--color-primitive-yellow-300) 62%);
   }
 
   p {

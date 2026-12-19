@@ -13,10 +13,10 @@
   }
 
   header p {
-    color: #AAA;
-    text-transform: uppercase;
-    font-family: Rubik, sans-serif;
-    font-weight: 600;
+    color: var(--color-neutral-solid-gray-700);
+    font-family: var(--font-family-sans);
+    font-weight: 400;
+    font-size: 16px;
   }
 
   header hr {
