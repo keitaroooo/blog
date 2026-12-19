@@ -7,7 +7,7 @@ tags:
 
 先日初めてunityでAndroid上で動くゲームを作って、Google Playで公開しました。
 
-[https://play.google.com/store/apps/details?id=com.Keitarooo.maze&hl=ja]
+[https://play.google.com/store/apps/details?id=com.Keitarooo.maze&hl=ja](https://play.google.com/store/apps/details?id=com.Keitarooo.maze&hl=ja)
 
 今回作ったゲームは、巨大迷路です。
 

@@ -32,18 +32,18 @@ tags:
 
 ホテルのやつは公式じゃないのであれですが、公式チャンネルも出してるみたいなので、是非見てみてください。
 
-[https://www.youtube.com/channel/UCWNewOqSFLhMiZ1XneLc5xA]
+[https://www.youtube.com/channel/UCWNewOqSFLhMiZ1XneLc5xA](https://www.youtube.com/channel/UCWNewOqSFLhMiZ1XneLc5xA)
 
 ## アキナ
 このコンビも結構有名で、ボケがサイコパスっぽい感じでそれが、はまります。
 
 2人ともボケもツッコミもできる感じで、何でもできる感じなので、本当に全国で人気が出るのもすぐな気がします。
 
-[https://youtu.be/jT303UKF6DA]
+[https://youtu.be/jT303UKF6DA](https://youtu.be/jT303UKF6DA)
 
 1つ目は雪山の遭難で、秋山が山名に指示するんですが、斜め上の回答をして、ツッコまれるといった感じで、結構多いパターンです。
 
-[https://youtu.be/laUzYiwTkpg]
+[https://youtu.be/laUzYiwTkpg](https://youtu.be/laUzYiwTkpg)
 
 これは、珍しく秋山がヤバいやつパターンなんですが、それのせいかこれが1番好きです。
 
@@ -53,21 +53,21 @@ YouTubeで何となく見たのですが、独特な間と「めっちゃええ�
 
 どこかジャルジャルやラーメンズを思い出させる言葉選びで面白いです。
 
-[https://youtu.be/Ztr53QrAljE]
+[https://youtu.be/Ztr53QrAljE](https://youtu.be/Ztr53QrAljE)
 
 これがめっちゃええやんのやつです。
 
-[https://youtu.be/-d1u-jHfgiA]
+[https://youtu.be/-d1u-jHfgiA](https://youtu.be/-d1u-jHfgiA)
 
 めっちゃええやん以外にも、こういうタイプの漫才もあって、2人とも間違いに気づかずどんどんずれていく所が私のツボにはまりました。
 
 同じタイプなんですが、これもめちゃくちゃはまりました。
 
-[https://youtu.be/qSJ5HVjX0_k]
+[https://youtu.be/qSJ5HVjX0_k](https://youtu.be/qSJ5HVjX0_k)
 
 公式チャンネルもあるので是非見てください。
 
-[https://www.youtube.com/channel/UCDishZFfEEFw_TRee8w4WRg]
+[https://www.youtube.com/channel/UCDishZFfEEFw_TRee8w4WRg](https://www.youtube.com/channel/UCDishZFfEEFw_TRee8w4WRg)
 
 ## かが屋
 最近注目されているコンビで、取りあえず見てみようと思い見たんですが、最初はあんまりかなと思いました。
@@ -78,7 +78,7 @@ YouTubeで何となく見たのですが、独特な間と「めっちゃええ�
 
 ネタが多すぎてあんまり見れてはいないんですが、その中で1番面白かったネタがこれです。
 
-[https://youtu.be/-9hqUa8SipY]
+[https://youtu.be/-9hqUa8SipY](https://youtu.be/-9hqUa8SipY)
 
 大事な話全然言わないなーって思ってたらそういう理由だったのかと分かり、その間もあってめちゃくちゃ笑いました。
 

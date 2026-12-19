@@ -33,13 +33,8 @@
     margin-right: 0.6em;
   }
 
-  header p.share,
   header p.updated {
     text-transform: none;
-  }
-
-  .share a {
-    margin-right: 0.8em;
   }
 
   .with-toc {
@@ -135,10 +130,6 @@
       {/each}
     </p>
   {/if}
-  <p class="share">
-    <a href="https://twitter.com/intent/tweet?text={encodeURIComponent(data.post.title)}&url={encodeURIComponent(data.post.url)}" target="_blank" rel="noreferrer">X</a>
-    <a href="https://b.hatena.ne.jp/entry/panel/?url={encodeURIComponent(data.post.url)}" target="_blank" rel="noreferrer">はてブ</a>
-  </p>
   <h1>{data.post.title}</h1>
   <hr />
 </header>
