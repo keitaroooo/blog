@@ -48,14 +48,10 @@
       <a href="/terms">Terms</a>
       |
       <a href="/privacy">Privacy</a>
-      |
-      <a href="/contact">Contact</a>
     </span>
     <br/>
     <span>
       &copy; {new Date().getFullYear()} KeitarooOO Blog.
-      Powered by <a href="https://kit.svelte.dev" target="_blank">SvelteKit</a>.
-      Template by <a href="https://www.twitter.com/Charca" target="_blank">Maxi Ferreira</a>.
     </span>
   </footer>
 </div>
