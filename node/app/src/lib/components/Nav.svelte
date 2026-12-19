@@ -9,47 +9,51 @@
 
 <style>
   nav {
-    align-items: flex-end;
+    align-items: center;
     display: flex;
     flex: 1;
-    font-family: Rubik, sans-serif;
+    font-family: var(--font-family-sans);
     font-weight: 700;
+    font-size: 16px;
     justify-content: flex-end;
-    text-transform: uppercase;
   }
 
   a {
-    color: inherit;
+    color: var(--color-neutral-solid-gray-900);
     text-decoration: none;
-    padding: 10px 5px;
+    padding: 8px;
     display: block;
     position: relative;
-    margin-left: 20px;
+    margin-left: 8px;
   }
 
-  a:not(.selected) {
-    opacity: 0.7;
+  a:visited {
+    color: var(--color-neutral-solid-gray-900);
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--color-key-900);
+    text-decoration: none;
   }
 
   a::before {
     content: '';
     position: absolute;
-    transition: transform .3s ease;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    height: 2px;
-    background: #AAA;
-    transform: scaleX(0);
+    left: 8px;
+    right: 8px;
+    bottom: 2px;
+    height: 3px;
+    background: transparent;
   }
 
-  a:hover::before,
-  .selected::before {
-    transform: scaleX(1);
+  .selected,
+  .selected:visited {
+    color: var(--color-key-900);
   }
 
   .selected::before {
-    background: #fd6378;
+    background: var(--color-key-900);
   }
 </style>
 

@@ -17,24 +17,27 @@
   nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4em 0.6em;
+    gap: 0.4em 0.8em;
     margin: 0 0 2em;
-    font-family: Rubik, sans-serif;
-    font-weight: 600;
-  }
-
-  a {
-    text-decoration: none;
+    font-family: var(--font-family-sans);
+    font-weight: 700;
+    font-size: 16px;
   }
 
   .count {
     margin-left: 0.35em;
-    color: #aaa;
+    color: var(--color-neutral-solid-gray-700);
     font-weight: 400;
-    font-size: 0.85em;
+    font-size: 16px;
+  }
+
+  a.selected,
+  a.selected:visited {
+    color: var(--color-key-900);
   }
 
   a.selected .name {
     text-decoration: underline;
+    text-decoration-thickness: 2px;
   }
 </style>
